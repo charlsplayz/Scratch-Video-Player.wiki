@@ -11,7 +11,7 @@ Press the Green Flag to Load everything and to refresh any leftover cache.
 Select the **[Open...]** button on the menu, then select a file type and browse your computer to load a video or an audio file.
 
 ### Loading YouTube Videos
-Select the **[Open YouTube Video...]** button, then enter either a `youtube.com/watch?v=` link or a `youtu.be` link.
+Select the **[Open Network URL...]** button, then in the dropdown select **[Open YouTube Video...]**, then enter either a YouTube link.
 
 ### Searching for Lyrics
 Click on the Lyrics button, then enter in the Song Name, then if you know the artist, enter it. Otherwise, leave it blank.
