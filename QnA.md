@@ -69,5 +69,5 @@ A: I want people to be able to see how the entire thing is built upon, and to ke
 
 ***
 
-#### Q: Why is the Cover Blobs extension created by Claude?
+#### Q: Why are three extensions created by Claude?
 A: I don't know JavaScript, and I've already done a lot of the work on the project. I don't wanna die...
